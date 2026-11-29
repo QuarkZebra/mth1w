@@ -376,7 +376,8 @@ const COURSE = {
     {d:64, iso:"2026-12-03", topic:"Measurement Systems, Units and Conversion", num:"6.1",
       note:D("1XmCCycwrpOPPmYQd2gpvzhJtTLrnFumv"),
       ans:"", /* key: D("1ASeEqPw9OQJ_oNbsaZfB8lbk9Lbqt1pK") */
-      extras:[["Core Concepts: Units and Multiplying by 10, 100, 1000", D("1tKlb6Odgy-d2A_LGZgfCyHINiz-OZSod"), "skills"],
+      extras:[["Prerequisite Skills", D("1oeG4dffyZ7mJxszUNMPOw1VoK7DcMI_8"), "skills"],
+              ["Core Concepts: Units and Multiplying by 10, 100, 1000", D("1tKlb6Odgy-d2A_LGZgfCyHINiz-OZSod"), "skills"],
               ["EQAO Questions", D("14f2Q3fPZFl4Kb9kj6homCfbQfqPhSeiX"), "eqao"],
               ["Converting Between Metric and Imperial", "https://www.youtube.com/watch?v=8SHTjGkbDp0", "vid"],
               ["Converting mm, cm, m and km (6 min)", "https://www.youtube.com/watch?v=kOJFSH_Bn9U", "vid"],
@@ -446,7 +447,9 @@ const COURSE = {
     {d:73, iso:"2026-12-16", topic:"Review", noteLabel:"Unit 6 Review",
       note:D("1Xhq1vStXAjJ3vGcJavmmq_kNrHHEE44U"),
       ans:"", /* key: D("1Q7pkAZmzH7P4v-1xT5EidVTESOXk7Wap") */
-      extras:[]},
+      extras:[/* summary: ["Unit 6 Summary", D("1LGMqhW2lV64q27akU9ewRhylfFS25gCf"), "summary"], */
+              /* core: ["Core Concepts Review", D("1dtx_OUQRMwpKmeKc8TMb0B05S92OgmzJ"), "skills"], ["Solutions", D("1a-DSsrF1M0VM0d7INpRBQhz0oCnuK_1c"), "ans"], */
+              ]},
     {d:74, iso:"2026-12-17", topic:"Unit 6 Test", flag:"test", extras:[]},
     /* Winter Escape pack deliberately NOT posted (puzzle day, no reading ahead).
        Pack: D("1K57U-cbp7DZH3TrFjWoekrN12C09jR5u")  Teacher key: D("1ykVg1rORlHpK9plXwtbMJiCFGdAS9JBx") */
