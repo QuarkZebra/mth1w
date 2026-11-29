@@ -447,9 +447,8 @@ const COURSE = {
     {d:73, iso:"2026-12-16", topic:"Review", noteLabel:"Unit 6 Review",
       note:D("1Xhq1vStXAjJ3vGcJavmmq_kNrHHEE44U"),
       ans:"", /* key: D("1Q7pkAZmzH7P4v-1xT5EidVTESOXk7Wap") */
-      extras:[/* summary: ["Unit 6 Summary", D("1LGMqhW2lV64q27akU9ewRhylfFS25gCf"), "summary"], */
-              /* core: ["Core Concepts Review", D("1dtx_OUQRMwpKmeKc8TMb0B05S92OgmzJ"), "skills"], ["Solutions", D("1a-DSsrF1M0VM0d7INpRBQhz0oCnuK_1c"), "ans"], */
-              ]},
+      extras:[["Unit 6 Summary", D("1LGMqhW2lV64q27akU9ewRhylfFS25gCf"), "summary"],
+              ["Core Concepts Review", D("1dtx_OUQRMwpKmeKc8TMb0B05S92OgmzJ"), "skills"], ["Solutions", D("1a-DSsrF1M0VM0d7INpRBQhz0oCnuK_1c"), "ans"]]},
     {d:74, iso:"2026-12-17", topic:"Unit 6 Test", flag:"test", extras:[]},
     /* Winter Escape pack deliberately NOT posted (puzzle day, no reading ahead).
        Pack: D("1K57U-cbp7DZH3TrFjWoekrN12C09jR5u")  Teacher key: D("1ykVg1rORlHpK9plXwtbMJiCFGdAS9JBx") */
@@ -461,7 +460,8 @@ const COURSE = {
     {d:76, iso:"2027-01-04", topic:"Financial Situations, Systems and Context", num:"7.1",
       note:D("1x7v8en0QFX1v6K79KOz8hkGy1GVX22jJ"),
       ans:"", /* key: D("1J0ks2sFtvcGpplHpEcKEe6y2j-Ra1J0I") */
-      extras:[["Core Concepts: Money to the Cent and Rates of Pay", D("1E7ExcFWh_qYMFXsbU-9jhiuSRvGxtMyA"), "skills"],
+      extras:[["Prerequisite Skills", D("1_6i6XUH8NjLk6G_NYxybclTctLRgpcXl"), "skills"],
+              ["Core Concepts: Money to the Cent and Rates of Pay", D("1E7ExcFWh_qYMFXsbU-9jhiuSRvGxtMyA"), "skills"],
               ["EQAO Questions", D("19rpctfn9ReSTKnaPUaH3BQIWMYqhQP7L"), "eqao"],
               ["Needs vs Wants", "https://www.youtube.com/watch?v=Wa8kYJV68LM", "vid"],
               ["Gross Pay and Net Pay in Canada (7 min)", "https://www.youtube.com/watch?v=XuBM7tzQdAY", "vid"]]},
@@ -513,7 +513,8 @@ const COURSE = {
     {d:84, iso:"2027-01-14", topic:"Review", noteLabel:"Unit 7 Review",
       note:D("1JnT6I9dsDboeAoJJDcWnSOXHmzk5sZ1U"),
       ans:"", /* key: D("1p4pHlVY9POXj1uL-LKrl8OMlECBQXxOA") */
-      extras:[]},
+      extras:[["Unit 7 Summary", D("1B44lp7920ZGiMSyKmNo2QXNlAwFBFwda"), "summary"],
+              ["Core Concepts Review", D("17fza8bO3Y_zc6PIqtqvD813f1cfIMAXG"), "skills"], ["Solutions", D("1bToKtn-411x6TBDoMjum2N9NBZSsHm6Y"), "ans"]]},
     {d:85, iso:"2027-01-15", topic:"Unit 7 Test", flag:"test", extras:[]},
   ]},
 
