@@ -133,7 +133,8 @@ const COURSE = {
     {d:16, iso:"2026-09-23", topic:"Algebraic Expressions", num:"2.1",
       note:D("1Vj3FB9JTvftt7Qk_Xdwuh-yaxKi_eWRG"),
       ans:D("1c6VAc3b1MfMYMAjHxLg5cNl2Qf6jSr-1"), /* key: D("1c6VAc3b1MfMYMAjHxLg5cNl2Qf6jSr-1") */
-      extras:[["Core Concepts: Groups and Expressions", D("1eH7hD1bSJGeaTWV2H_S_IiUBcV8v1TH4"), "skills"],
+      extras:[["Prerequisite Skills", D("1LMnywKA7fmVqFdhA1hKYQohWzQqoYDsu"), "skills"],
+              ["Core Concepts: Groups and Expressions", D("1eH7hD1bSJGeaTWV2H_S_IiUBcV8v1TH4"), "skills"],
               ["EQAO Questions", D("1NsWFWZLg1xj-Zbkt6OxeCZDiMsm7_f-V"), "eqao"],
               ["Algebraic Substitution", "https://www.youtube.com/watch?v=XJmXvZdRRNQ", "vid"]]},
     {d:17, iso:"2026-09-24", topic:"Coding 2 · Input and Pseudocode", num:"2.2",
@@ -206,7 +207,9 @@ const COURSE = {
     {d:30, iso:"2026-10-15", topic:"Review", noteLabel:"Unit 2 Review",
       note:D("1X75-icUfhEmZgWiPHPeIb3HFzRPw3P06"),
       ans:D("1qDrYxYiRSe4DCLDbNZ0D2LpRq3inXrlG"), /* key: D("1qDrYxYiRSe4DCLDbNZ0D2LpRq3inXrlG") */
-      extras:[["Connections and Extensions", D("1k9sIf6AJm4Rr9WYPT5G736Vooiubi71F"), "doc"],
+      extras:[["Unit 2 Summary", D("1_9AhECIGc1I1PeGLejyWX56W1OMlBxN9"), "summary"],
+              ["Core Concepts Review", D("1I8ZJmDrW3Z2gv1Fw62h2j5wy-oEl-LqW"), "skills"], ["Solutions", D("12NC9tjWwZmo-stSho_3ZVngsbzYw9m1E"), "ans"],
+              ["Connections and Extensions", D("1k9sIf6AJm4Rr9WYPT5G736Vooiubi71F"), "doc"],
               ["Answers", D("1Yxe8tOgX1aGL1WGa8XoFmZ87ajHRkjjv"), "ans"]]},
     {d:31, iso:"2026-10-16", topic:"Unit 2 Test", flag:"test", extras:[]},
   ]},
