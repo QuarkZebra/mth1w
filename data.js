@@ -124,7 +124,7 @@ const COURSE = {
     {d:14, iso:"2026-09-21", topic:"Review", noteLabel:"Unit 1 Review",
       note:D("1m69B9i07Ou-D5oFV0Aa1t2OAxwE9ZqF8"),
       ans:D("1ohldN3AU_m4LAhMcBT9fWWEqQWy6Xa_M"), /* key: D("1ohldN3AU_m4LAhMcBT9fWWEqQWy6Xa_M") */
-      extras:[]},
+      extras:[["Unit 1 Summary", D("1urKLiNDCj_wKv5k30ccyvT2g4DZ-55F1"), "summary"]]},
     {d:15, iso:"2026-09-22", topic:"Unit 1 Test", flag:"test", extras:[]},
   ]},
 
@@ -266,7 +266,7 @@ const COURSE = {
     {d:42, iso:"2026-11-02", topic:"Review", noteLabel:"Unit 3 Review",
       note:D("15iz2XJOS3JtZR4KLMQQYxBHWGRoISE9w"),
       ans:D("1S0lxbIWJ88xlcyst2Zb5LZOpo9QAlcMB"), /* key: D("1S0lxbIWJ88xlcyst2Zb5LZOpo9QAlcMB") */
-      extras:[]},
+      extras:[["Unit 3 Summary", D("1NyHDw-ZEsrV-6pEV5h-aUnpEhGrlOvaC"), "summary"]]},
     {d:43, iso:"2026-11-03", topic:"Unit 3 Test", flag:"test", extras:[]},
   ]},
 
@@ -309,7 +309,7 @@ const COURSE = {
     {d:52, iso:"2026-11-16", topic:"Review", noteLabel:"Unit 4 Review",
       note:D("1zsTzdyRT-mnNe3SieUNcSSW_8uAzanb3"),
       ans:D("1dEfys6adXIxPi8quexKFp1rx5o_TFDeW"), /* key: D("1dEfys6adXIxPi8quexKFp1rx5o_TFDeW") */
-      extras:[]},
+      extras:[["Unit 4 Summary", D("1KUmUpqEQ52WMq8_JmUhArrzPpH_ChM_V"), "summary"]]},
     {d:53, iso:"2026-11-17", topic:"Unit 4 Test", flag:"test", extras:[]},
   ]},
 
