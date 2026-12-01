@@ -361,7 +361,7 @@ const COURSE = {
               ["Math Modelling: Getting a Solution", "https://www.youtube.com/watch?v=wwck9hVjlQc", "vid"]]},
     {d:62, iso:"2026-12-01", topic:"Modelling: Assessing and Reporting", num:"5.8",
       note:D("1Azgj9ROLUcAHoMNuqWFziyuQduNYsJUW"),
-      ans:"", /* key: D("1Y6DSsND1NzNXq6G051J9XSkblQKqALZ3") */
+      ans:D("1Y6DSsND1NzNXq6G051J9XSkblQKqALZ3"), /* key: D("1Y6DSsND1NzNXq6G051J9XSkblQKqALZ3") */
       extras:[["Core Concepts: Tenths and Staying Inside the Data (Parts 4 and 5)", D("1FBG8q-ayRCTszLPdI-qQxC3bhv5kZxZ9"), "skills"], /* skills key: D("1N8liw40saWdX74d_SraMdh1XheeChgyU") */
               ["EQAO Questions", D("1CZ22cxDbCmrNa32J0DgsdKxUdle-IDwS"), "eqao"],
               ["Math Modelling: Analysis", "https://www.youtube.com/watch?v=EpnSdicc8hw", "vid"],
