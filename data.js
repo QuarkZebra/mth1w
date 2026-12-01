@@ -355,7 +355,7 @@ const COURSE = {
               ["Math Modelling: Defining Variables", "https://www.youtube.com/watch?v=oQTrwJWTc4M", "vid"]]},
     {d:61, iso:"2026-11-30", topic:"Modelling: Creating the Model", num:"5.7",
       note:D("1TWfSPTi6hDrWHGKV04NmmopbX62CSG7E"),
-      ans:"", /* key: D("1n1GGQp6QN9X3xqsCbZAFkWr5bh4CwT5y") */
+      ans:D("1n1GGQp6QN9X3xqsCbZAFkWr5bh4CwT5y"), /* key: D("1n1GGQp6QN9X3xqsCbZAFkWr5bh4CwT5y") */
       extras:[["Core Concepts: Tenths and Staying Inside the Data (Parts 1 to 3)", D("1FBG8q-ayRCTszLPdI-qQxC3bhv5kZxZ9"), "skills"], /* skills key: D("1N8liw40saWdX74d_SraMdh1XheeChgyU") */
               ["EQAO Questions", D("1uaVdKh2XcB959qHTh5DJibXwUFZoUy3G"), "eqao"],
               ["Math Modelling: Getting a Solution", "https://www.youtube.com/watch?v=wwck9hVjlQc", "vid"]]},
