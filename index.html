@@ -1382,6 +1382,7 @@ const THEME={
     S.e={ln:S.el("line","ln"),rg:S.el("ellipse","rg",{rx:10,ry:10}),pt:S.el("circle","pt",{r:4.5})};
     /* the line tool: lines live in the kept layer and stay until removed */
     S.lines=[];S.pend=null;S.origin=null;S.hover=-1;
+    S.lineTool=false;   /* off since 1 Dec 2026 (Matt): clicks no longer plant points; set true to bring the line tool back */
     const G=20,m2=v=>String(v).replace(/-/g,"−"),gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
     const snap=e=>{const gx=Math.round((e.clientX+scrollX-S.origin.x)/G),gy=Math.round((S.origin.y-e.clientY-scrollY)/G);return{gx,gy,px:S.origin.x+gx*G,py:S.origin.y-gy*G}};
     const mkPoint=(P)=>({mk:S.el("circle","mk",{r:4.5,style:"opacity:1"},S.keep),lbl:S.el("text","ctext",{style:"opacity:1"},S.keep),P});
@@ -1396,6 +1397,7 @@ const THEME={
       return `y = ${ms}x${bs}`;
     };
     document.addEventListener("click",e=>{
+      if(!S.lineTool)return;
       if(!e.target||!e.target.closest||e.target.closest('a,button,input,textarea,select,[role="link"],.tipwrap,label'))return;
       if(S.hover>=0){const L=S.lines.splice(S.hover,1)[0];L.g.remove();S.hover=-1;if(!S.lines.length&&!S.pend)S.origin=null;return}
       if(!S.origin){const pg=document.querySelector(".page").getBoundingClientRect();S.origin={x:pg.left+scrollX,y:scrollY+innerHeight}}
