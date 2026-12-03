@@ -68,6 +68,7 @@ body.vc #vcur{display:block}
 #vcur .ghosts,#vcur .theme,#vcur .hud{opacity:0;transition:opacity .2s}
 #vcur.on .ghosts,#vcur.on .theme,#vcur.on .hud{opacity:1}
 #vcur.hid .ghosts,#vcur.hid .theme,#vcur.hid .hud{opacity:0}
+#vcur.on:not(.lk) .theme{opacity:0}   /* 3 Dec 2026: off a link the normal pointer shows */
 #vcur .lbl{font-family:var(--mono);font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;transition:opacity .15s}
 #vcur .skull,#vcur .haz{opacity:0;transition:opacity .12s;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
 #vcur .pt{stroke-width:1.8;transition:transform .12s;transform-origin:center;transform-box:fill-box}
@@ -77,7 +78,7 @@ body.vc #vcur{display:block}
 #vcur .mk{fill:var(--bg);stroke-width:2;opacity:0}
 #vcur .ctext{font-family:var(--mono);font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;opacity:0}
 #vcur .eq{font-size:12px}
-@media(hover:hover) and (pointer:fine){body.vc,body.vc *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
+@media(hover:hover) and (pointer:fine){body.vc.vlk,body.vc.vlk *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
 .page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem 4rem;position:relative;z-index:1}
 
 /* Today hero — click it to jump to that day in the table */
@@ -1369,12 +1370,13 @@ if(reduce)drawStatic();else bgRaf=requestAnimationFrame(loop);
    hover one and it says "Click to remove line"; Escape cancels a pending
    point, or clears all the lines. Over a link the dot stays the same size
    and flips to reverse contrast (hollow dot, filled ring) in the link's
-   colour, with a short readout for the unit: (x, y) on y = 2x + 1, a
+   colour, with a short readout for the unit (since 3 Dec 2026 the dot shows
+   only over a link; no trail, no speed effects): (x, y) on y = 2x + 1, a
    radius and area, a percent, x² + bx + c, a tally, or simple interest.
    The shared warning pointers (red skull on answer keys, the
    triangle on the calculator pill) apply as everywhere. */
 const THEME={
-  samples:true,
+  samples:false,
   subject(name){return /number/i.test(name)?"num":/algebra/i.test(name)?"alg":/relation/i.test(name)?"lin":/data/i.test(name)?"data":/geometry|measurement/i.test(name)?"geo":/financial/i.test(name)?"fin":""},
   init(S){
     const cs=getComputedStyle(document.documentElement);
@@ -1426,15 +1428,14 @@ const THEME={
     for(let i=0;i<4;i++){const a=Math.random()*6.283,v=2+Math.random()*3;S.drop(S.mx,S.my,S.c,850,{vx:Math.cos(a)*v,vy:Math.sin(a)*v,burst:true,w:4,h:14,rx:1,rot:Math.random()*90})}
   },
   frame(S){
-    const e=S.e,{mx,my,c,sp}=S,G=20,q=Math.min(sp,30);
+    const e=S.e,{mx,my,c}=S,G=20;
     if(!S.bgN--){S.bgN=60;const cs=getComputedStyle(document.documentElement);S.bg=cs.getPropertyValue("--bg").trim();S.red=cs.getPropertyValue("--ans").trim()||"#cc3344";S.accent=cs.getPropertyValue("--accent").trim()}
     const warn=S.onAns||S.onHaz;
     /* the shared warning pointers take over on answer keys and the calculator pill; otherwise the dot and ring, reverse contrast on a link */
     if(warn){e.pt.style.opacity=0;e.rg.style.opacity=0}
     else{
       e.pt.setAttribute("cx",mx);e.pt.setAttribute("cy",my);e.pt.style.opacity=1;
-      e.rg.setAttribute("cx",mx);e.rg.setAttribute("cy",my);e.rg.setAttribute("rx",10+q*.4);e.rg.setAttribute("ry",Math.max(5,10-q*.15));
-      e.rg.setAttribute("transform",`rotate(${S.ang*180/Math.PI} ${mx} ${my})`);e.rg.setAttribute("stroke",c);e.rg.style.opacity=.75;
+      e.rg.setAttribute("cx",mx);e.rg.setAttribute("cy",my);e.rg.setAttribute("rx",10);e.rg.setAttribute("ry",10);e.rg.setAttribute("stroke",c);e.rg.style.opacity=.75;
       if(S.on){e.pt.setAttribute("fill",S.bg);e.pt.setAttribute("stroke",c);e.rg.setAttribute("fill",c);e.rg.setAttribute("fill-opacity",.28)}
       else{e.pt.setAttribute("fill",c);e.pt.setAttribute("stroke",S.bg);e.rg.setAttribute("fill","none")}
     }
@@ -1546,7 +1547,6 @@ const THEME={
       S.kind=t?subject(t):"";S.entered=performance.now();
       S.mx=e.clientX;S.my=e.clientY;S.now=performance.now();   // the pointer may have jumped here before its move event
       S.tgt=t;if(t&&THEME.enter)THEME.enter(S);
-      if(t&&t.closest("header")){S.now=performance.now();S.mx=e.clientX;S.my=e.clientY;(THEME.hello||THEME.burst)(S)}   // a top-of-page control: the site's hello (or its burst) greets the pointer
     }
   });
   document.addEventListener("mouseout",e=>{if(!e.relatedTarget){tgt=null;hide=false}});
@@ -1571,12 +1571,9 @@ const THEME={
       else{S.on=true;S.rect=r}
     }
     S.boost+=((S.on?1:0)-S.boost)*.2;
+    const lk=S.on&&!hide;if(lk!==S.lk){S.lk=lk;svg.classList.toggle("lk",lk);document.body.classList.toggle("vlk",lk)}   /* 3 Dec 2026 (Matt): the site's glyph only over a link; no trail, no speed effects */
     S.c=S.on&&tcol?tcol:accent();
     S.fast=Math.max(0,Math.min(1,(S.sp-FAST)/12));
-    if(THEME.samples&&S.sp>.8&&!hide&&Math.hypot(S.mx-ldx,S.my-ldy)>=10){S.drop(S.mx,S.my,THEME.sampleColor?THEME.sampleColor(S):S.c,1400,THEME.sample?THEME.sample(S):null);ldx=S.mx;ldy=S.my}
-    pk=Math.max(S.sp,pk*.94);
-    if(pk>26&&S.sp<5&&!burst){burst=true;THEME.burst(S)}
-    if(pk<10)burst=false;
     S.samples.length=0;
     for(let i=live.length-1;i>=0;i--){
       const g=live[i],age=now-g.born;
