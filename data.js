@@ -378,7 +378,7 @@ const COURSE = {
   {name:"Geometry and Measurement", days:[
     {d:64, iso:"2026-12-03", topic:"Measurement Systems, Units and Conversion", num:"6.1",
       note:D("1XmCCycwrpOPPmYQd2gpvzhJtTLrnFumv"),
-      ans:"", /* key: D("1ASeEqPw9OQJ_oNbsaZfB8lbk9Lbqt1pK") */
+      ans:D("1ASeEqPw9OQJ_oNbsaZfB8lbk9Lbqt1pK"), /* key: D("1ASeEqPw9OQJ_oNbsaZfB8lbk9Lbqt1pK") */
       extras:[["Prerequisite Skills", D("1oeG4dffyZ7mJxszUNMPOw1VoK7DcMI_8"), "skills"],
               ["Core Concepts: Units and Multiplying by 10, 100, 1000", D("1tKlb6Odgy-d2A_LGZgfCyHINiz-OZSod"), "skills"],
               ["EQAO Questions", D("14f2Q3fPZFl4Kb9kj6homCfbQfqPhSeiX"), "eqao"],
