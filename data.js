@@ -387,7 +387,7 @@ const COURSE = {
               ["Converting cm² to m² and Back (4 min)", "https://www.youtube.com/watch?v=E1JpENSBQjA", "vid"]]},
     {d:65, iso:"2026-12-04", topic:"Perimeter and Area in 2D · Composite Shapes", num:"6.2",
       note:D("1vWzbHOwTAszhzTwWUtNezfrmUA9h4XBM"),
-      ans:"", /* key: D("1AIQlklUMG1bIC5srz6yiACVqdjYc2x1a") */
+      ans:D("1AIQlklUMG1bIC5srz6yiACVqdjYc2x1a"), /* key: D("1AIQlklUMG1bIC5srz6yiACVqdjYc2x1a") */
       extras:[["Core Concepts: Area and Perimeter on a Grid", D("1fNQ9o_EPcQgxQsXBEVLfFuQWNoNPKYbm"), "skills"],
               ["EQAO Questions", D("1EMImB44s9SGBk9WoI13FCtgE1ouwSDVH"), "eqao"],
               ["Perimeter and Area of a Composite Shape", "https://www.youtube.com/watch?v=rBpsauKXPfs", "vid"],
