@@ -396,7 +396,7 @@ const COURSE = {
               ["Composite Shapes: Adding and Cutting Out Pieces (13 min)", "https://www.youtube.com/watch?v=e_eMh19jKIQ", "vid"]]},
     {d:66, iso:"2026-12-07", topic:"Designing to a Constraint", num:"6.3",
       note:D("1O1h7vkYNJmLdxJnVRqKKtG-gQTCrf51u"),
-      ans:"", /* key: D("1wlB6QzcvJQTHaRZ2IRL8rFbrPVH_82RW") */
+      ans:D("1wlB6QzcvJQTHaRZ2IRL8rFbrPVH_82RW"), /* key: D("1wlB6QzcvJQTHaRZ2IRL8rFbrPVH_82RW") */
       extras:[["Core Concepts: Doubling Sides and Fixed Perimeters", D("1KA1OCSpeYrV_f8iwdi5Afh43wB3Gl08p"), "skills"],
               ["EQAO Questions", D("1cFCwt9Sc6unrni38VTiJaTFrSGNX8cBG"), "eqao"],
               ["Maximizing Area with a Fixed Perimeter", "https://www.youtube.com/watch?v=Rie6kF1UZD0", "vid"],
