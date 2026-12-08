@@ -403,7 +403,7 @@ const COURSE = {
               ["The Effects of Changing Dimensions", "https://www.youtube.com/watch?v=mtlvdt_adc8", "vid"]]},
     {d:67, iso:"2026-12-08", topic:"The Pythagorean Relationship", num:"6.4",
       note:D("1aL3ugZjZhYwb5RUVhUZHRpwXkhI-DweD"),
-      ans:"", /* key: D("1b3RIQ4yhGBGWpZRcSsekZ8M1qZEnA2x1") */
+      ans:D("1b3RIQ4yhGBGWpZRcSsekZ8M1qZEnA2x1"), /* key: D("1b3RIQ4yhGBGWpZRcSsekZ8M1qZEnA2x1") */
       extras:[["Core Concepts: Squares, Square Roots and Missing Parts", D("1PMU45ry2qvE-cLVwSoM0kZ8oThO1heew"), "skills"],
               ["EQAO Questions", D("1EszQfJVxrODyrc41N74z5mGE7kLaJHqK"), "eqao"],
               ["What Is the Pythagorean Theorem?", "https://www.youtube.com/watch?v=oOhq1T80LEo", "vid"],
