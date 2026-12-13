@@ -413,7 +413,7 @@ const COURSE = {
       extras:[]},
     {d:69, iso:"2026-12-10", topic:"Angle Relationships: Interior and Exterior Angles", num:"6.5",
       note:D("1IeAm3ozqiC9i_6WEfJ_jAwK-X5FTzdkP"),
-      ans:"", /* key: D("1Oe7HCEuugO6evFa1-4L3VwYon6s189a7") */
+      ans:D("1Oe7HCEuugO6evFa1-4L3VwYon6s189a7"), /* key: D("1Oe7HCEuugO6evFa1-4L3VwYon6s189a7") */
       extras:[["Core Concepts: Turns and Missing Angles", D("18I9GWNzJx5gLEw7Yqq5MMLzW35JfCZAm"), "skills"],
               ["EQAO Questions", D("1RZdQfxpVUqMGx4kMvyaASxAsR2tlGW9K"), "eqao"],
               ["Opposite, Supplementary and Complementary Angles (4 min)", "https://www.youtube.com/watch?v=I0aQCz4IVYE", "vid"],
