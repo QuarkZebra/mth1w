@@ -423,7 +423,7 @@ const COURSE = {
               ["Angle Theorems: Top 10", "https://www.youtube.com/watch?v=Bq1QyT-HZrU", "vid"]]},
     {d:70, iso:"2026-12-11", topic:"Triangle and Circle Relationships", num:"6.6",
       note:D("1fHOfOGDGqvf3ng51W4hvfG9YzuQsnHGg"),
-      ans:"", /* key: D("1nGCYxRZl8ptdESr8_pP5lmUU8OcpirAR") */
+      ans:D("1nGCYxRZl8ptdESr8_pP5lmUU8OcpirAR"), /* key: D("1nGCYxRZl8ptdESr8_pP5lmUU8OcpirAR") */
       extras:[["Core Concepts: Equal Sides, Radii and Halving", D("16EGwxpjU-yXHuk1gS4FNqIawPMoBs0ju"), "skills"],
               ["EQAO Questions", D("11nd0y9wpaoVUgowQUb_9V1F-2eZOk28r"), "eqao"],
               ["Can These Sides Make a Triangle? (1 min)", "https://www.youtube.com/watch?v=HPcX0D0uinU", "vid"],
