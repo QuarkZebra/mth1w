@@ -431,7 +431,7 @@ const COURSE = {
               ["Circle Theorems", "https://www.youtube.com/watch?v=dBIlCD_JF9Q", "vid"]]},
     {d:71, iso:"2026-12-14", topic:"Volume: Prisms, Pyramids, Cylinders and Cones", num:"6.7",
       note:D("1uxj_gQMTKP86J2iZEUvmpk_kKbOwzTS5"),
-      ans:"", /* key: D("116yX2npCafLVe9ZnypJpm5-fXjtuE9HO") */
+      ans:D("116yX2npCafLVe9ZnypJpm5-fXjtuE9HO"), /* key: D("116yX2npCafLVe9ZnypJpm5-fXjtuE9HO") */
       extras:[["Core Concepts: Layers of Cubes and One Third", D("1_jRTjNsqCo5SX_1d6tuyWLW5nrZTKv7v"), "skills"],
               ["EQAO Questions", D("1EoDIANXOfGErgrbvN_ubuirtG3rLGDlL"), "eqao"],
               ["How Many Cones Fill a Cylinder?", "https://www.youtube.com/watch?v=Yr53Ji4SZDg", "vid"],
