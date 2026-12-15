@@ -440,7 +440,7 @@ const COURSE = {
               ["Volume of a Pyramid (8 min)", "https://www.youtube.com/watch?v=JQD__LQTrYA", "vid"]]},
     {d:72, iso:"2026-12-15", topic:"Calculations in 3D · Surface Area", num:"6.8",
       note:D("1lopc-UuhwL2z5umboYBGyJOAhnoVVYPH"),
-      ans:"", /* key: D("1lSKL_UHdtOHtuDXNrqNDWQjCTxa4pOMb") */
+      ans:D("1lSKL_UHdtOHtuDXNrqNDWQjCTxa4pOMb"), /* key: D("1lSKL_UHdtOHtuDXNrqNDWQjCTxa4pOMb") */
       extras:[["Core Concepts: Faces and Nets", D("1FgwLq1uuRkaTT16fgQIUSI-mbMK0NsDk"), "skills"],
               ["EQAO Questions", D("1cAEx77sg7KJJ6n5_B1gQsf7D-3aXjIb5"), "eqao"],
               ["Volumes of Composite Solids", "https://www.youtube.com/watch?v=I4VGICORQLE", "vid"],
