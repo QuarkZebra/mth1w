@@ -449,7 +449,7 @@ const COURSE = {
               ["Surface Area of a Square Pyramid (9 min)", "https://www.youtube.com/watch?v=4s5klzj3248", "vid"]]},
     {d:73, iso:"2026-12-16", topic:"Review", noteLabel:"Unit 6 Review",
       note:D("1Xhq1vStXAjJ3vGcJavmmq_kNrHHEE44U"),
-      ans:"", /* key: D("1Q7pkAZmzH7P4v-1xT5EidVTESOXk7Wap") */
+      ans:D("1Q7pkAZmzH7P4v-1xT5EidVTESOXk7Wap"), /* key: D("1Q7pkAZmzH7P4v-1xT5EidVTESOXk7Wap") */
       extras:[["Unit 6 Summary", D("1LGMqhW2lV64q27akU9ewRhylfFS25gCf"), "summary"],
               ["Core Concepts Review", D("1dtx_OUQRMwpKmeKc8TMb0B05S92OgmzJ"), "skills"], ["Solutions", D("1a-DSsrF1M0VM0d7INpRBQhz0oCnuK_1c"), "ans"]]},
     {d:74, iso:"2026-12-17", topic:"Unit 6 Test", flag:"test", extras:[]},
